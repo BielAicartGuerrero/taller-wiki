@@ -1,0 +1,302 @@
+[
+  {
+    "id": "rosca-metrica",
+    "titulo": "Rosca métrica",
+    "categoria": "fijaciones",
+    "sinonimos": ["métrico","rosca","tornillo métrico","rosca ISO","ISO"],
+    "resumen": "La rosca métrica es un tipo de rosca estandarizada que se utiliza en tornillos y tuercas. Se caracteriza por tener un paso definido según el diámetro del tornillo, medido en milímetros. Es importante elegir la tuerca adecuada para que coincida con la rosca del tornillo.",
+    "tabla": [{"medida": "M6","paso": "1 mm"},
+              {"medida": "M8","paso": "1,25 mm"},
+              {"medida": "M10","paso": "1,5 mm"},
+              {"medida": "M12","paso": "1,75 mm"}],
+    "procedimiento": [
+      "Identifica el diámetro del tornillo (M6, M8, M10, etc.).",
+      "Selecciona una tuerca con el mismo diámetro y paso.",
+      " Enrosca la tuerca a mano hasta que llegue al tope.",
+      "Aprieta con una llave respetando el par de apriete recomendado."
+    ],
+    "consejos": [
+      "Asegúrate de que la tuerca y el tornillo tengan el mismo paso para evitar dañar la rosca.",
+      "Si el tornillo está en una zona con vibraciones, considera usar una tuerca autoblocante para evitar que se afloje."
+    ],
+    "relacionados": [
+      "tuerca",
+      "par-de-apriete"
+    ]
+  },
+
+  {
+    "id": "tuerca",
+    "titulo": "Tuerca",
+    "categoria": "fijaciones",
+    "sinonimos": ["tuercas","rosca interna","pieza roscada"],
+    "resumen": "Pieza roscada que se enrosca en un tornillo para sujetar dos piezas. Se elige según el diámetro y paso del tornillo. Se aprieta con una llave respetando el par de apriete recomendado.",
+    "tabla": [],
+    "procedimiento": [
+      "Identifica el diámetro y paso del tornillo.",
+      "Selecciona una tuerca compatible.",
+      "Enrosca la tuerca a mano hasta que llegue al tope.",
+      "Aprieta con una llave respetando el par de apriete recomendado."
+    ],
+    "consejos": [
+      "Si la tuerca se afloja con el tiempo, considera usar una tuerca autoblocante o aplicar un fijador de roscas.",
+      "Evita apretar demasiado la tuerca para no dañar la rosca del tornillo."
+    ],
+    "relacionados": [
+      "rosca-metrica",
+      "par-de-apriete"
+    ]
+  },
+
+  {
+    "id": "taco",
+    "titulo": "Taco",
+    "categoria": "fijaciones",
+    "sinonimos": ["tacos", "taco de pared", "taco de expansión"],
+    "resumen": "Pieza que se introduce en un agujero de la pared para que el tornillo agarre. Se elige según el material: pared maciza, ladrillo hueco o pladur. Se instala con una broca del diámetro indicado.",
+    "tabla": [],
+    "procedimiento": [
+      "Selecciona el taco adecuado según el material de la pared.",
+      "Marca el punto donde quieres colocar el tornillo.",
+      "Taladra un agujero con la broca del diámetro indicado en el taco.",
+      "Introduce el taco en el agujero hasta que quede al ras de la pared.",
+      "Enrosca el tornillo en el taco hasta que quede firme."
+    ],
+    "consejos": [
+      "Asegúrate de que el taco esté completamente insertado en el agujero antes de colocar el tornillo.",
+      "Si el taco no entra fácilmente, no lo fuerces: taladra un poco más o utiliza un taco de menor diámetro."
+    ],
+    "relacionados": [
+      "rosca-metrica",
+      "tuerca"
+    ]
+  },
+
+  {
+    "id": "par-de-apriete",
+    "titulo": "Par de apriete",
+    "categoria": "fijaciones",
+    "sinonimos": ["par de torsión", "torque", "apriete"],
+    "resumen": "Valor que indica la fuerza con la que se debe apretar un tornillo o tuerca. Se mide en Newton-metro (Nm) y depende del diámetro y material del tornillo. Se utiliza una llave dinamométrica para asegurar el apriete correcto.",
+    "tabla": [],
+    "procedimiento": [
+      "Consulta la tabla de pares de apriete recomendados según el diámetro y material del tornillo.",
+      "Coloca la llave dinamométrica en el tornillo o tuerca.",
+      "Ajusta la llave al valor de par de apriete recomendado.",
+      "Aprieta hasta que la llave indique que se ha alcanzado el par de apriete."
+    ],
+    "consejos": [
+      "No excedas el par de apriete recomendado para evitar dañar la rosca o la pieza.",
+      "Si no tienes una llave dinamométrica, aprieta con firmeza pero sin forzar, y considera consultar a un profesional si es crítico."
+    ],
+    "relacionados": [
+      "rosca-metrica",
+      "tuerca",
+      "taco"
+    ]
+  },
+
+  {
+    "id": "grifo",
+    "titulo": "Grifo",
+    "categoria": "fontaneria",
+    "sinonimos": ["grifería", "mezclador", "llave de agua"],
+    "resumen": "Dispositivo que regula el paso del agua en un punto de consumo. Puede tener juntas que se deterioran con el tiempo y provocan goteos. Se puede desmontar para cambiar la junta o pieza dañada.",
+    "tabla": [],
+    "procedimiento": [
+      "Cierra el agua.",
+      "Desmonta el grifo según el tipo (cartucho, disco cerámico  o compresión).",
+      "Identifica la pieza dañada (junta, arandela, cartucho).",
+      "Sustituye la pieza por una nueva y vuelve a montar el grifo."
+    ],
+    "consejos": [
+      "Lleva la pieza vieja a la tienda para comprar la misma medida.",
+      "Si el grifo sigue goteando después de cambiar la junta, puede ser necesario cambiar el cartucho o la pieza interna."
+    ],
+    "relacionados": [
+      "junta",
+      "sifon",
+      "teflon"
+    ]
+  },
+
+  {
+    "id": "junta",
+    "titulo": "Junta",
+    "categoria": "fontaneria",
+    "sinonimos": ["juntas", "arandela", "sello"],
+    "resumen": "Pieza que se coloca entre dos superficies para evitar fugas de agua. Se deteriora con el tiempo y provoca goteos. Se puede cambiar desmontando la unión y colocando una nueva junta del mismo diámetro y grosor.",
+    "tabla": [],
+    "procedimiento": [
+      "Cierra el agua.",
+      "Desmonta la unión donde está la junta.",
+      "Retira la junta vieja y limpia la superficie.",
+      "Coloca la nueva junta y vuelve a montar la unión."
+    ],
+    "consejos": [
+      "Lleva la junta vieja a la tienda para comprar la misma medida.",
+      "Si la fuga persiste después de cambiar la junta, revisa que las superficies estén limpias y que la junta esté correctamente colocada."
+    ],
+    "relacionados": [
+      "grifo",
+      "sifon",
+      "teflon"
+    ]
+  },
+
+  {
+    "id": "sifon",
+    "titulo": "Sifón",
+    "categoria": "fontaneria",
+    "sinonimos": ["sifón de lavabo", "sifón de fregadero", "trampa de agua"],
+    "resumen": "Dispositivo en forma de U que se coloca en el desagüe para evitar que los malos olores del alcantarillado entren en la vivienda. Puede acumular restos y obstruirse, provocando malos olores o goteos. Se puede desmontar para limpiar y cambiar las juntas.",
+    "tabla": [],
+    "procedimiento": [
+      "Cierra el agua.",
+      "Coloca un cubo debajo del sifón para recoger el agua residual.",
+      "Desmonta el sifón desenroscando las tuercas.",
+      "Limpia el interior del sifón y las juntas.",
+      "Vuelve a montar el sifón asegurándote de que las juntas estén en su sitio y aprieta las tuercas con moderación."
+    ],
+    "consejos": [
+      "Si el sifón sigue goteando después de limpiar y cambiar las juntas, puede ser necesario reemplazar el sifón completo.",
+      "Evita apretar demasiado las tuercas para no dañar las roscas o las juntas."
+    ],
+    "relacionados": [
+      "grifo",
+      "junta",
+      "teflon"
+    ]
+  },
+
+  {
+    "id": "teflon",
+    "titulo": "Teflón",
+    "categoria": "fontaneria",
+    "sinonimos": ["cinta de teflón", "cinta selladora", "PTFE"],
+    "resumen": "Cinta que se enrolla en la rosca de un tubo o pieza para evitar fugas de agua. Se coloca en el sentido de la rosca y se aprieta con moderación. Es importante limpiar la rosca antes de aplicar la cinta.",
+    "tabla": [],
+    "procedimiento": [
+      "Limpia la rosca del tubo o pieza.",
+      "Corta un trozo de cinta de teflón de unos 20-30 cm.",
+      "Enróllala en el sentido de la rosca, cubriendo toda la superficie de la rosca.",
+      "Aprieta la pieza o tubo con moderación para evitar dañar la rosca o la cinta."
+    ],
+    "consejos": [
+      "No uses demasiada cinta de teflón, ya que puede dificultar el apriete y provocar fugas.",
+      "Si la fuga persiste después de aplicar la cinta, revisa que la rosca esté en buen estado y que la pieza esté correctamente apretada."
+    ],
+    "relacionados": [
+      "grifo",
+      "junta",
+      "sifon"
+    ]
+  },
+
+  {
+    "id": "multimetro",
+    "titulo": "Multímetro",
+    "categoria": "electricidad",
+    "sinonimos": ["tester", "polímetro", "voltímetro"],
+    "resumen": "Instrumento que permite medir tensión, intensidad y resistencia eléctrica. Se utiliza para comprobar el estado de un circuito o componente eléctrico. Es importante seleccionar la magnitud y el rango adecuados antes de realizar la medida.",
+    "tabla": [],
+    "procedimiento": [
+      "Selecciona la magnitud que deseas medir (tensión, intensidad o resistencia) en el multímetro.",
+      "Coloca las puntas del multímetro en los puntos del circuito donde deseas realizar la medida.",
+      "Lee el valor en la pantalla del multímetro y asegúrate de que esté dentro del rango esperado."
+    ],
+    "consejos": [
+      "Antes de medir, asegúrate de que el multímetro esté correctamente configurado y que las puntas estén en buen estado.",
+      "Nunca midas tensión en un circuito con el multímetro configurado para medir intensidad, ya que esto puede dañar el instrumento y ser peligroso."
+    ],
+    "relacionados": [
+      "fusible",
+      "tension",
+      "seccion-cable"
+    ]
+  },
+
+  {
+    "id": "fusible",
+    "titulo": "Fusible",
+    "categoria": "electricidad",
+    "sinonimos": ["fusibles", "protección eléctrica", "dispositivo de seguridad"],
+    "resumen": "Dispositivo de seguridad que protege un circuito eléctrico de sobrecorrientes. Se funde cuando la corriente supera su valor nominal, interrumpiendo el flujo eléctrico y evitando daños en el circuito o incendio. Se debe reemplazar por uno del mismo valor.",
+    "tabla": [],
+    "procedimiento": [
+      "Identifica el valor nominal del fusible que se ha fundido (por ejemplo, 5 A, 10 A, etc.).",
+      "Desconecta la corriente eléctrica antes de manipular el fusible.",
+      "Retira el fusible fundido del portafusibles.",
+      "Coloca un fusible nuevo con el mismo valor nominal en el portafusibles.",
+      "Vuelve a conectar la corriente eléctrica y verifica que el circuito funcione correctamente."
+    ],
+    "consejos": [
+      "Nunca reemplaces un fusible fundido por uno de mayor valor, ya que esto puede provocar daños en el circuito o incendio.",
+      "Si un fusible se funde repetidamente, revisa el circuito para identificar la causa de la sobrecorriente antes de reemplazarlo."
+    ],
+    "relacionados": [
+      "multimetro",
+      "tension",
+      "seccion-cable"
+    ]
+  },
+
+  {
+    "id": "tension",
+    "titulo": "Tensión",
+    "categoria": "electricidad",
+    "sinonimos": ["voltaje", "diferencia de potencial", "V"],
+    "resumen": "Magnitud eléctrica que representa la diferencia de potencial entre dos puntos de un circuito. Se mide en voltios (V) y puede ser continua (DC) o alterna (AC). Es importante medir la tensión con un multímetro para comprobar el estado de un circuito o componente eléctrico.",
+    "tabla": [],
+    "procedimiento": [
+      "Selecciona la función de medición de tensión en el multímetro (AC o DC según corresponda).",
+      "Coloca las puntas del multímetro en los puntos del circuito donde deseas medir la tensión.",
+      "Lee el valor en la pantalla del multímetro y asegúrate de que esté dentro del rango esperado."
+    ],
+    "consejos": [
+      "Antes de medir, asegúrate de que el multímetro esté correctamente configurado y que las puntas estén en buen estado.",
+      "Nunca midas tensión en un circuito con el multímetro configurado para medir intensidad, ya que esto puede dañar el instrumento y ser peligroso."
+    ],
+    "relacionados": [
+      "multimetro",
+      "fusible",
+      "seccion-cable"
+    ]
+  },
+
+  {
+    "id": "seccion-cable",
+    "titulo": "Sección del cable",
+    "categoria": "electricidad",
+    "sinonimos": ["sección de conductor", "grosor del cable", "diámetro del cable"],
+    "resumen": "Valor que indica el grosor del conductor de un cable eléctrico. Se mide en milímetros cuadrados (mm²) y determina la capacidad de corriente que puede soportar el cable sin sobrecalentarse. Es importante elegir la sección adecuada según la potencia del circuito y la longitud del cable.",
+    "tabla": [
+      {
+        "medida": "1,5 mm²",
+        "paso": "Iluminación"
+      },
+      {
+        "medida": "2,5 mm²",
+        "paso": "Enchufes"
+      },
+      {
+        "medida": "4 mm²",
+        "paso": "Cocina o horno"
+      }
+    ],
+    "procedimiento": [
+      "Consulta la potencia del circuito y la longitud del cable para determinar la sección adecuada.",
+      "Selecciona un cable con la sección adecuada según la tabla de capacidades de corriente.",
+      "Instala el cable siguiendo las normas de seguridad eléctrica y asegurándote de que esté correctamente conectado a los dispositivos y protecciones del circuito."
+    ],
+    "consejos": [
+      "No uses un cable con una sección menor a la recomendada, ya que esto puede provocar sobrecalentamiento y riesgo de incendio.",
+      "Si no estás seguro de la sección adecuada, consulta a un electricista o utiliza una tabla de capacidades de corriente para cables eléctricos."
+    ],
+    "relacionados": [
+      "multimetro",
+      "fusible",
+      "tension"
+    ]
+  }
+]
